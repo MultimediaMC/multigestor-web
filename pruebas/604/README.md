@@ -1,0 +1,1 @@
+MultiGestor 6.0.4 de prueba. Selección de diseños en Mis cuentas y Configuración > Apariencia. Windows usa el servicio de Drive 6.0.3 y requiere Edge. Android 11+ usa la cuenta del dispositivo. Respalda tus datos antes de actualizar. EXE sin firma de editor.
