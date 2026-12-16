@@ -1,4 +1,4 @@
-const root=self.registration.scope,cacheName='mg-iphone-610';
+const root=self.registration.scope,cacheName='mg-iphone-6011';
 self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll([root,root+'icon.png',root+'app.webmanifest']))));
 self.addEventListener('fetch',e=>{
  const r=e.request;

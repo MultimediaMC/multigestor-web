@@ -1,0 +1,2 @@
+07e40e13360bfd90997c118b0ddd6cf2224fe4fe4ac874f2d7e6fbceee697778  MultiGestor.apk
+05d74bdd694edff67f8bff5ea566807d8f5c758ed4f72dea476d0bd5b3762929  MultiGestor.exe
